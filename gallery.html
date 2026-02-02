@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Gallery - Valentine's Day</title>
+</head>
+
+<body class="bg-ghibli-sky font-hand overflow-x-hidden min-h-screen">
+    <!-- Navigation Back -->
+    <a href="index.html"
+        class="fixed top-6 left-6 z-50 bg-white/80 p-3 rounded-full shadow-lg hover:scale-110 transition-transform">
+        ⬅️ Back
+    </a>
+
+    <!-- Header -->
+    <header class="text-center py-12 relative z-10">
+        <h1 class="text-white text-5xl font-bold drop-shadow-lg mb-2">Just The Two Of Us</h1>
+        <p class="text-white/90 text-xl">Capturing our moments</p>
+    </header>
+
+    <!-- Polaroid Grid -->
+    <main class="container mx-auto px-4 pb-20 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 p-8">
+
+            <!-- Photo 1 -->
+            <div class="polaroid group transform rotate-2 hover:rotate-0 hover:z-20 transition-all duration-300">
+                <div class="bg-white p-4 pb-12 shadow-md relative">
+                    <div class="bg-gray-200 aspect-square mb-4 overflow-hidden">
+                        <!-- Placeholder Image -->
+                        <div class="w-full h-full bg-cover bg-center"
+                            style="background-image: url('https://picsum.photos/400/400?random=1');"></div>
+                    </div>
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-gray-700 font-bold handwriting">
+                        My Favorite Smile
+                    </div>
+                    <!-- Tape Interaction -->
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-white/40 -rotate-3 blur-[1px]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div
+                class="polaroid group transform -rotate-3 hover:rotate-0 hover:z-20 transition-all duration-300 mt-12 md:mt-0">
+                <div class="bg-white p-4 pb-12 shadow-md relative">
+                    <div class="bg-gray-200 aspect-square mb-4 overflow-hidden">
+                        <div class="w-full h-full bg-cover bg-center"
+                            style="background-image: url('https://picsum.photos/400/400?random=2');"></div>
+                    </div>
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-gray-700 font-bold handwriting">
+                        Adventure Time
+                    </div>
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-white/40 rotate-2 blur-[1px]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="polaroid group transform rotate-1 hover:rotate-0 hover:z-20 transition-all duration-300">
+                <div class="bg-white p-4 pb-12 shadow-md relative">
+                    <div class="bg-gray-200 aspect-square mb-4 overflow-hidden">
+                        <div class="w-full h-full bg-cover bg-center"
+                            style="background-image: url('https://picsum.photos/400/400?random=3');"></div>
+                    </div>
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-gray-700 font-bold handwriting">
+                        Silly Faces
+                    </div>
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-white/40 -rotate-1 blur-[1px]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div class="polaroid group transform -rotate-2 hover:rotate-0 hover:z-20 transition-all duration-300">
+                <div class="bg-white p-4 pb-12 shadow-md relative">
+                    <div class="bg-gray-200 aspect-square mb-4 overflow-hidden">
+                        <div class="w-full h-full bg-cover bg-center"
+                            style="background-image: url('https://picsum.photos/400/400?random=4');"></div>
+                    </div>
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-gray-700 font-bold handwriting">
+                        Coffee Dates
+                    </div>
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-white/40 rotate-1 blur-[1px]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 5 -->
+            <div
+                class="polaroid group transform rotate-3 hover:rotate-0 hover:z-20 transition-all duration-300 mt-12 md:mt-0">
+                <div class="bg-white p-4 pb-12 shadow-md relative">
+                    <div class="bg-gray-200 aspect-square mb-4 overflow-hidden">
+                        <div class="w-full h-full bg-cover bg-center"
+                            style="background-image: url('https://picsum.photos/400/400?random=5');"></div>
+                    </div>
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-gray-700 font-bold handwriting">
+                        Us <3 </div>
+                            <div
+                                class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-8 bg-white/40 -rotate-2 blur-[1px]">
+                            </div>
+                    </div>
+                </div>
+
+            </div>
+    </main>
+
+    <!-- Background Forest Silhouette (CSS only) -->
+    <div class="fixed bottom-0 left-0 right-0 h-32 bg-[#2d4c3b] z-0 rounded-t-[50%_10%]"></div>
+    <div class="fixed bottom-0 right-0 w-64 h-64 bg-[#2d4c3b] z-0 rounded-tl-full opacity-80"></div>
+    <div class="fixed bottom-0 left-0 w-48 h-48 bg-[#1e3328] z-0 rounded-tr-full opacity-90"></div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

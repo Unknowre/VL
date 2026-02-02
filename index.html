@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine's Day</title>
+</head>
+
+<body>
+  <div id="app" class="relative w-full h-screen overflow-hidden font-hand bg-gray-100">
+    <!-- Background Layer -->
+    <!-- Using a CSS gradient for now, can be replaced with an image later -->
+    <div id="background"
+      class="absolute inset-0 z-0 bg-gradient-to-b from-ghibli-sky to-ghibli-green transition-all duration-1000 ease-in-out blur-md scale-105">
+      <!-- Sun/Clouds decoration -->
+      <div class="absolute top-10 left-10 w-24 h-24 bg-white/40 rounded-full blur-xl"></div>
+      <div class="absolute top-20 right-20 w-32 h-12 bg-white/30 rounded-full blur-lg"></div>
+    </div>
+
+    <!-- Overlay (Paper) -->
+    <div id="paper-container"
+      class="absolute inset-0 z-10 flex items-center justify-center transition-all duration-700">
+      <div id="paper"
+        class="bg-ghibli-paper p-12 rounded-sm shadow-2xl cursor-pointer transform hover:scale-105 transition-transform duration-300 relative max-w-md w-full mx-4 text-center border shadow-[#5c4033]/20">
+        <!-- Paper texture effect -->
+        <div
+          class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')] opacity-50 pointer-events-none">
+        </div>
+
+        <div class="relative z-10">
+          <h1 class="text-4xl text-[#5c4033] mb-2 font-bold tracking-wider">Happy Valentine's Day</h1>
+          <p class="text-[#8B4513]/60 text-sm mt-4 tracking-widest uppercase">Click to Open</p>
+        </div>
+
+        <!-- Decoration placeholders mimicking Ghibli spirits -->
+        <div
+          class="absolute -top-3 -right-3 w-8 h-8 bg-black rounded-full flex items-center justify-center animate-bounce delay-700">
+          <div class="w-2 h-2 bg-white rounded-full mr-1"></div>
+          <div class="w-2 h-2 bg-white rounded-full"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content (Revealed after click) -->
+    <div id="main-content"
+      class="absolute inset-0 z-20 flex flex-col items-center justify-center pointer-events-none opacity-0 transition-opacity duration-500">
+      <!-- Header/Welcome -->
+      <div
+        class="mb-8 text-center transform translate-y-4 transition-all duration-700 opacity-0 delay-100 content-item">
+        <h2 class="text-3xl text-white font-bold drop-shadow-md">Welcome</h2>
+      </div>
+
+      <!-- Buttons container -->
+      <div class="flex flex-col gap-6 w-full max-w-sm px-6 pointer-events-auto">
+        <!-- Button 1 -->
+        <button onclick="window.location.href='timeline.html'"
+          class="ghibli-btn group relative bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-lg hover:shadow-xl hover:bg-white transition-all transform hover:-translate-y-1 content-item opacity-0 translate-y-4"
+          style="transition-delay: 200ms;">
+          <span class="block font-bold text-xl text-[#5c4033]">From the beginning until now</span>
+          <div
+            class="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity text-2xl">
+            🌱</div>
+        </button>
+
+        <!-- Button 2 -->
+        <button onclick="window.location.href='gallery.html'"
+          class="ghibli-btn group relative bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-lg hover:shadow-xl hover:bg-white transition-all transform hover:-translate-y-1 content-item opacity-0 translate-y-4"
+          style="transition-delay: 400ms;">
+          <span class="block font-bold text-xl text-[#5c4033]">Just the two of us</span>
+          <div
+            class="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity text-2xl">
+            🎎</div>
+        </button>
+
+        <!-- Button 3 -->
+        <button onclick="window.location.href='travel.html'"
+          class="ghibli-btn group relative bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-lg hover:shadow-xl hover:bg-white transition-all transform hover:-translate-y-1 content-item opacity-0 translate-y-4"
+          style="transition-delay: 600ms;">
+          <span class="block font-bold text-xl text-[#5c4033]">Traveling together</span>
+          <div
+            class="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity text-2xl">
+            ✈️</div>
+        </button>
+      </div>
+
+      <!-- Totoro Decoration (Bottom Corner) -->
+      <div
+        class="absolute bottom-0 right-0 w-32 h-32 opacity-0 transition-opacity duration-1000 delay-1000 content-item">
+        <!-- Pure CSS Totoro placeholder -->
+        <div class="w-24 h-32 bg-gray-400 rounded-t-full relative mx-auto">
+          <div class="absolute top-10 left-4 w-4 h-4 bg-white rounded-full">
+            <div class="absolute top-1 left-1 w-1 h-1 bg-black rounded-full"></div>
+          </div>
+          <div class="absolute top-10 right-4 w-4 h-4 bg-white rounded-full">
+            <div class="absolute top-1 left-1 w-1 h-1 bg-black rounded-full"></div>
+          </div>
+          <div class="absolute top-20 left-1/2 -translate-x-1/2 w-16 h-10 bg-white rounded-full opacity-80"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+// Tailwind 4 doesn't strictly need this file if CSS imports are used, 
+// but we can keep it empty or delete it.
+// Deleting it is cleaner as we moved config to CSS.
+// However, since I can't delete files easily, I will leave it or ignore it.
+// Actually, I should probably migrate the theme config to CSS variables if I go full v4, 
+// OR just downgrade to v3. Downgrading might be safer but fixing forward is better.
+// Let's try to stick with v4 since that's what installed.
+// V4 config is done in CSS @theme block.
